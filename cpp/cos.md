@@ -9,6 +9,7 @@ Najważniejsze podzespoły:
 
 Ranking podzespołów:
 ----------------
+
 |Podzespół | Producent|
 | |----- | ----- |
 |Procesor | Intel |

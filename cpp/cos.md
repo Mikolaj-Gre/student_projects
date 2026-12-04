@@ -10,11 +10,11 @@ Najważniejsze podzespoły:
 Ranking podzespołów:
 ----------------
 
-|Podzespół | Producent|
-| |----- | ----- |
-|Procesor | Intel |
-|Karta Graficzna | NVIDIA |
-|RAM | Kingston |
+| Podzespół | Producent |
+| ------- | ------- |
+| Procesor | Intel |
+| Karta Graficzna | NVIDIA |
+| RAM | Kingston |
 
 ## Zdjęcie komputera
 -----------------
